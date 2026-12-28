@@ -29,6 +29,8 @@ We introduce **Disease Foundation**, a vision-language foundation model that lea
 
 Unlike traditional CLIP-based VLM pre-training, Disease Foundation directly trains the AI model to detect and localize diseases, a key medical task, improving data and compute efficiency. Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
 
+> Download the model: [![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
+
 
 ## Highlights
 
