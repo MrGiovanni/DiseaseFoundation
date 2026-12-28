@@ -25,9 +25,9 @@
 
 ## Disease Foundation
 
-We introduce **Disease Foundation**, a vision-language foundation model that learns to detect and segment diseases directly from radiology reports, without requiring disease segmentation masks. Our new loss functions transform disease descriptions into constraints on disease **presence, location, and extent**, enabling the model to align high-resolution, voxel-level 3D image features with diseases and their attributes. 
+We introduce **Disease Foundation**, a medical vision-language model. Instead of CLIP-style pre-training, Disease Foundation is directly trained to detect and segment diseases. Since segmentation masks are scarce, we use radiology reports to train at scale: new loss functions teach Disease Foundation to segment diseases that match each report's description of disease presence, location, extent, and attributes. Disease foundation performed zero-shot text-prompted disease detection and segmentation, and learns high-resolution 3D features aligned with language.
 
-Unlike traditional CLIP-based VLM pre-training, Disease Foundation directly trains the AI model to detect and localize diseases, a key medical task, improving data and compute efficiency. Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
+By directly training to detect and localize diseases, key medical tasks, Disease Foundation achieves better data and compute efficiency. Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
 
 > Download the model: [![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
 
