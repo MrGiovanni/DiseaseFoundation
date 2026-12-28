@@ -1,0 +1,160 @@
+organ,code,disease,item
+adrenal gland,SCTID:89977008,adrenal thickening,肾上腺_肾上腺增粗
+adrenal gland,SCTID:874912007,nodule,肾上腺_结节
+adrenal gland,SCTID:255036008,adenoma,肾上腺_腺瘤
+adrenal gland,SCTID:237782001,adrenal thickening,肾上腺_肾上腺增粗
+adrenal gland,SCTID:16357751000119101,adenoma,肾上腺_腺瘤
+adrenal gland,SCTID:1217058003,adrenal thickening,肾上腺_肾上腺增粗
+adrenal gland,SCTID:15636691000119106,adrenal lesion,肾上腺_肾上腺病灶
+adrenal gland,SCTID:15634671000119101,adrenal lesion,肾上腺_肾上腺病灶
+adrenal gland,SCTID:302826002,adenoma,肾上腺_腺瘤
+adrenal gland,SCTID:16357791000119106,adenoma,肾上腺_腺瘤
+bladder,SCTID:89977008,wall thickening,膀胱_壁增厚
+bladder,SCTID:73368009,foley catheter,膀胱_Foley导尿管
+bladder,SCTID:20154006,pneumaturia,膀胱_积气
+bladder,SCTID:54768000,bladder distension,膀胱_膀胱扩张
+bladder,SCTID:20568009,catheter,膀胱_导尿管
+bladder,SCTID:197866008,diverticulum,膀胱_憩室
+bladder,SCTID:38822007,cystitis,膀胱_膀胱炎
+bladder,SCTID:300457003,soft tissue lesion,膀胱_软组织病灶
+gallbladder,SCTID:235919008,cholelithiasis,胆囊_胆囊结石
+gallbladder,SCTID:89977008,wall thickening,胆囊_壁增厚
+gallbladder,SCTID:70342003,cholelithiasis,胆囊_胆囊结石
+gallbladder,SCTID:25322007,distension,胆囊_扩张
+gallbladder,SCTID:271861000,pericholecystic fluid,胆囊_胆囊周围积液
+gallbladder,SCTID:27123005,sludge,胆囊_胆泥
+gallbladder,SCTID:721723003,adenomyomatosis,胆囊_胆囊腺肌症
+gallbladder,SCTID:76581006,cholecystitis,胆囊_胆囊炎
+gallbladder,SCTID:138561000119104,mass,胆囊_占位
+gallbladder,SCTID:266474003,cholelithiasis,胆囊_胆囊结石
+gallbladder,SCTID:300346007,lesion,胆囊_病灶
+gallbladder,SCTID:126854002,mass,胆囊_占位
+kidney,SCTID:722223000,cyst,肾_囊肿
+kidney,SCTID:95570007,nephrolithiasis,肾_肾结石
+kidney,SCTID:77945009,cyst,肾_囊肿
+kidney,SCTID:43064006,hydronephrosis,肾_肾积水
+kidney,SCTID:441872001,scarring,肾_瘢痕
+kidney,SCTID:197659005,atrophy,肾_萎缩
+kidney,SCTID:40068008,hydroureteronephrosis,肾_肾盂输尿管积水
+kidney,SCTID:128310007,hypodensity,肾_低密度影
+kidney,SCTID:197820003,pelviectasis,肾_肾盂扩张
+kidney,SCTID:25990002,extrarenal pelvis,肾_肾外肾盂
+kidney,SCTID:257552002,perinephric stranding,肾_肾周脂肪间隙模糊
+kidney,SCTID:1144325002,atrophy,肾_萎缩
+kidney,SCTID:286628000,nephrostomy tube,肾_肾造瘘管
+kidney,SCTID:95581005,hydronephrosis,肾_肾积水
+kidney,SCTID:45816000,pyelonephritis,肾_肾盂肾炎
+kidney,SCTID:724103005,perinephric fluid,肾_肾周积液
+kidney,SCTID:111404004,perinephric stranding,肾_肾周脂肪间隙模糊
+kidney,SCTID:79131000119100,lesion,肾_病灶
+kidney,SCTID:431481000124104,cyst,肾_囊肿
+kidney,SCTID:49008000,malrotation,肾_旋转不良
+kidney,SCTID:707770004,duplicated collecting system,肾_重复集合系统
+kidney,SCTID:94181000119108,duplicated collecting system,肾_重复集合系统
+kidney,SCTID:1078991000119106,angiomyolipoma,肾_血管平滑肌脂肪瘤
+kidney,SCTID:1079001000119106,angiomyolipoma,肾_血管平滑肌脂肪瘤
+kidney,SCTID:5397007,extrarenal pelvis,肾_肾外肾盂
+kidney,SCTID:48638002,calcification,肾_钙化灶
+kidney,SCTID:765773009,atrophy,肾_萎缩
+kidney,SCTID:36689008,pyelonephritis,肾_肾盂肾炎
+kidney,SCTID:765774003,atrophy,肾_萎缩
+kidney,SCTID:129748009,calcification,肾_钙化灶
+kidney,SCTID:129755006,calcification,肾_钙化灶
+kidney,SCTID:52988006,lesion,肾_病灶
+kidney,SCTID:237897009,calcification,肾_钙化灶
+kidney,SCTID:309088003,mass,肾_占位
+kidney,SCTID:1255620003,obstructive uropathy,肾_梗阻性尿路病
+kidney,SCTID:129128006,infection,肾_感染
+kidney,SCTID:254921004,angiomyolipoma,肾_血管平滑肌脂肪瘤
+kidney,SCTID:300848003,mass,肾_占位
+kidney,SCTID:367643001,cyst,肾_囊肿
+liver,SCTID:85057007,cyst,肝_囊肿
+liver,SCTID:197321007,hepatic steatosis,肝_脂肪肝
+liver,SCTID:94381002,metastasis,肝_转移瘤
+liver,SCTID:80515008,hepatomegaly,肝_肝大
+liver,SCTID:45752008,focal fatty infiltration,肝_局灶性脂肪浸润
+liver,SCTID:19943007,cirrhosis,肝_肝硬化
+liver,SCTID:79654002,edema,肝_水肿
+liver,SCTID:93469006,hemangioma,肝_血管瘤
+liver,SCTID:128310007,hypodensity,肝_低密度影
+liver,SCTID:300331000,lesion,肝_病灶
+liver,SCTID:267038008,periportal edema,肝_门静脉周围水肿
+liver,SCTID:129748009,calcification,肝_钙化灶
+liver,SCTID:27916005,abscess,肝_脓肿
+liver,SCTID:714253009,granuloma,肝_肉芽肿
+liver,SCTID:18027006,liver transplant,肝_肝移植术后
+liver,SCTID:271861000,fluid collection,肝_积液
+liver,SCTID:19585003,postsurgical change,肝_术后改变
+liver,SCTID:27721004,biliary hamartoma,肝_胆管错构瘤
+liver,SCTID:89835009,atrophy,肝_萎缩
+liver,SCTID:174425003,liver transplant,肝_肝移植术后
+liver,SCTID:129755006,calcification,肝_钙化灶
+liver,SCTID:300332007,mass,肝_肿块
+liver,SCTID:14799000,metastasis,肝_转移瘤
+liver,SCTID:128241005,hepatitis,肝_肝炎
+liver,SCTID:429494008,fluid collection,肝_积液
+liver,SCTID:92186001,benign lesion,肝_良性病灶
+liver,SCTID:428187007,nodule,肝_结节
+liver,SCTID:62484002,fibrosis,肝_纤维化
+liver,SCTID:126851005,neoplastic lesion,肝_肿瘤性病灶
+liver,SCTID:128926000,post-treatment changes,肝_治疗后改变
+liver,SCTID:4147007,mass,肝_肿块
+liver,SCTID:442021009,enlargement,肝_增大
+liver,SCTID:17672001,fluid collection,肝_积液
+liver,SCTID:715068009,fluid collection,肝_积液
+liver,SCTID:300848003,mass,肝_肿块
+liver,SCTID:75100008,abscess,肝_脓肿
+pancreas,SCTID:88281007,atrophy,胰腺_萎缩
+pancreas,SCTID:235969000,ductal dilatation,胰腺_胰管扩张
+pancreas,SCTID:690771000119106,ipmn,胰腺_导管内乳头状黏液性肿瘤
+pancreas,SCTID:773200006,fatty atrophy,胰腺_脂肪性萎缩
+pancreas,SCTID:235494005,chronic pancreatitis,胰腺_慢性胰腺炎
+pancreas,SCTID:257552002,fat stranding,胰腺_脂肪间隙模糊
+pancreas,SCTID:235957008,fluid collection,胰腺_积液
+pancreas,SCTID:31258000,cyst,胰腺_囊肿
+pancreas,SCTID:129748009,calcification,胰腺_钙化
+pancreas,SCTID:235493004,ductal dilatation,胰腺_胰管扩张
+pancreas,SCTID:75694006,pancreatitis,胰腺_胰腺炎
+pancreas,SCTID:197456007,acute pancreatitis,胰腺_急性胰腺炎
+pancreas,SCTID:425810000,pancreatic mass,胰腺_胰腺占位
+pancreas,SCTID:111374002,pseudocyst,胰腺_假性囊肿
+pancreas,SCTID:19585003,postsurgical changes,胰腺_术后改变
+pancreas,SCTID:129755006,calcification,胰腺_钙化
+pancreas,SCTID:1284843006,fat stranding,胰腺_脂肪间隙模糊
+pancreas,SCTID:25322007,ductal dilatation,胰腺_胰管扩张
+pancreas,SCTID:44636008,pancreatitis,胰腺_胰腺炎
+pancreas,SCTID:429494008,fluid collection,胰腺_积液
+pancreas,SCTID:271861000,fluid collection,胰腺_积液
+spleen,SCTID:16294009,splenomegaly,脾_脾大
+spleen,SCTID:10362008,splenule,脾_副脾
+spleen,SCTID:22996003,infarct,脾_梗死
+spleen,SCTID:442360003,calcification,脾_钙化
+spleen,SCTID:79040006,cyst,脾_囊肿
+spleen,SCTID:48391002,granuloma,脾_肉芽肿
+spleen,SCTID:128310007,hypodensity,脾_低密度灶
+spleen,SCTID:93472004,hemangioma,脾_血管瘤
+spleen,SCTID:141701000119101,lesion,脾_病灶
+spleen,SCTID:45647009,granuloma,脾_肉芽肿
+spleen,SCTID:300848003,mass,脾_占位
+spleen,SCTID:52988006,lesion,脾_病灶
+stomach,SCTID:84089009,hiatal hernia,胃_食管裂孔疝
+stomach,SCTID:735499005,gastric distension,胃_胃扩张
+stomach,SCTID:173747005,roux-en-y gastric bypass,胃_Roux-en-Y胃旁路术后
+stomach,SCTID:49245001,gastrojejunostomy,胃_胃空肠吻合术后
+stomach,SCTID:470571004,gastrostomy tube,胃_胃造瘘管
+stomach,SCTID:17102003,nasogastric tube,胃_鼻胃管
+stomach,SCTID:89977008,wall thickening,胃_胃壁增厚
+stomach,SCTID:91109007,varices,胃_静脉曲张
+stomach,SCTID:19923001,enteric tube,胃_胃肠管
+stomach,SCTID:442338001,gastric bypass,胃_胃旁路术后
+stomach,SCTID:79654002,edema,胃_水肿
+stomach,SCTID:4556007,gastritis,胃_胃炎
+stomach,SCTID:25062003,enteric tube,胃_胃肠管
+stomach,SCTID:126824007,mass,胃_肿块
+stomach,SCTID:83059008,gastric tube,胃_管状胃
+stomach,SCTID:303699009,enteric tube,胃_胃肠管
+stomach,SCTID:300297002,mass,胃_肿块
+stomach,SCTID:128060009,varices,胃_静脉曲张
+esophagus,SCTID:28670008,varices,食管_静脉曲张
+esophagus,SCTID:78974003,dilatation,食管_扩张
+esophagus,SCTID:89977008,wall thickening,食管_管壁增厚

@@ -43,13 +43,30 @@ By directly training to detect and localize diseases, key medical tasks, Disease
 
 ## State-of-the-art disease detection across 113 diseases
 
+
+
+
 <p align="center">
   <img src="documents/merlin_radar_113.png" width="800" alt="Disease detection AUC across 113 diseases on the Merlin official test"/>
 </p>
 
-On the Merlin official test (4,990 CTs), Disease Foundation 
+
+**External Test on the Merlin Official Test Set.** Disease Foundation 
 surpasses leading medical foundation VLMs in the detection of 113 diseases across 10 organs. Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 8
-times more data.
+times more data. *No CT scan from Merlin (train or test) was used to train Disease Foundation.* Other models in the table may have seen Merlin data in training.
+
+| Rank | Model | Institution | Mean AUC (%) | Links |
+|:---:|:---|:---|:---:|:---|
+| 1 | **Disease Foundation** | Johns Hopkins University | **89.9** | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/MrGiovanni/DiseaseFoundation) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](#reproduce-the-merlin-official-test-result) |
+| 2 | RADAR | Alibaba DAMO Academy | 83.8\* | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/alibaba-damo-academy/damo-radar) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/radar-generalist/RADAR) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#radar) |
+| 3 | RadFinder | University of Freiburg | 73.7 | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/lmb-freiburg/radfinder) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/lmb-freiburg/radfinder-2610-full) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#radfinder) |
+| 4 | NV-Reason-CT | NVIDIA | 72.5 | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/NVIDIA-Medtech/NV-Reason-CT) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/nvidia/NV-Reason-CT) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#nv-reason-ct) |
+| 4 | FlexiCT | Georgia Institute of Technology | 72.5 | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/ricklisz/FlexiCT) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/ricklisz123/FlexiCT-3D-VLM) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#flexict) |
+| 6 | Merlin | Stanford University | 67.5 | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/StanfordMIMI/Merlin) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/stanfordmimi/Merlin) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#merlin) |
+| 7 | Jolia | Raidium | 66.9 | [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/raidium/Jolia) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#jolia) |
+| 8 | SPECTRE | Eindhoven University of Technology | 61.8 | [![GitHub](https://img.shields.io/badge/GitHub-code-181717?logo=github)](https://github.com/cclaess/SPECTRE) [![Hugging Face](https://img.shields.io/badge/🤗-Hugging_Face-yellow)](https://huggingface.co/cclaess/SPECTRE) [![Reproduce](https://img.shields.io/badge/reproduce-results-blue)](baselines/README.md#spectre) |
+
+\* RADAR does not cover prostate diseases: its mean is over the other 9 organs (110 diseases). Over these same 110 diseases, Disease Foundation reaches 90.1.
 
 
 ## Paper
@@ -244,6 +261,11 @@ rules:
 The result averages diseases within each organ, then organs. It prints fractions, so 0.899 means 89.9.
 
 </details>
+
+## Reproduce the baselines
+
+The code to reproduce the 7 baselines in the Merlin test set (SPECTRE, Jolia, Merlin, NV-Reason-CT,
+FlexiCT, RadFinder and RADAR) are in [baselines/README.md](baselines/README.md).
 
 ## Citation
 

@@ -1,0 +1,53 @@
+diff --git a/RADAR_inference/inference_merlin_testset.py b/RADAR_inference/inference_merlin_testset.py
+index 476eec5..d939e68 100644
+--- a/RADAR_inference/inference_merlin_testset.py
++++ b/RADAR_inference/inference_merlin_testset.py
+@@ -129,11 +129,8 @@ class DataFolder(Dataset):
+             print('Please modify the --img_dir to your own path.')
+             assert False
+         
+-        merlin_info = json.load(open('../ckpt/merlin_report.json'))
+-        patient_list = []
+-        for id,minfo in merlin_info.items():
+-            if minfo['split'] == 'test':
+-                patient_list.append(id+'.nii.gz')
++        # Merlin test CTs to run: one Merlin id per line in the file TEST_LIST
++        patient_list = [l.strip() + '.nii.gz' for l in open(os.environ['TEST_LIST']) if l.strip()]
+ 
+         self.img_paths = [
+             os.path.join(img_dir, p)
+@@ -164,6 +161,10 @@ class DataFolder(Dataset):
+         
+         self.test_items = ['主动脉_主动脉瘤', '主动脉_粥样硬化', '大肠_粘膜下水肿', '大肠_阑尾炎', '小肠_梗阻', '心脏_主动脉瓣钙化', '心脏_心影（脏）增大', '肝_肝内胆管扩张', '肝_肝大', '肝_脂肪肝', '肺_胸腔积液', '肺_膨胀不全', '肾_低密度影', '肾_囊肿', '肾_肾积水', '胆囊_结石', '胰腺_萎缩', '脾_脾大', '腰椎_骨折', '食管_裂孔疝', '胆囊_术后胆囊缺失']
+         self.map_radar_merlin = {'主动脉_主动脉瘤': 'abdominal_aortic_aneurysm', '主动脉_粥样硬化': 'atherosclerosis', '大肠_粘膜下水肿': 'submucosal_edema', '大肠_阑尾炎': 'appendicitis', '小肠_梗阻': 'bowel_obstruction', '心脏_主动脉瓣钙化': 'aortic_valve_calcification', '心脏_心影（脏）增大': 'cardiomegaly', '肝_肝内胆管扩张': 'biliary_ductal_dilation', '肝_肝大': 'hepatomegaly', '肝_脂肪肝': 'hepatic_steatosis', '肺_胸腔积液': 'pleural_effusion', '肺_膨胀不全': 'atelectasis', '肾_低密度影': 'renal_hypodensities', '肾_囊肿': 'renal_cyst', '肾_肾积水': 'hydronephrosis', '胆囊_结石': 'gallstones', '胰腺_萎缩': 'pancreatic_atrophy', '脾_脾大': 'splenomegaly', '腰椎_骨折': 'fracture', '食管_裂孔疝': 'hiatal_hernia', '胆囊_术后胆囊缺失': 'surgically_absent_gallbladder'}
++        if os.environ.get('TEXT_ITEMS'):   # text prompts from TEXT_ITEMS replace the 20 released items; 胆囊_术后胆囊缺失 stays last
++            ours = list(json.load(open(os.environ['TEXT_ITEMS'])))
++            self.test_items = ours + ['胆囊_术后胆囊缺失']
++            self.map_radar_merlin.update({k: f'item{i:03d}' for i, k in enumerate(ours)})
+         self.test_organs = list(set([item.split('_')[0] for item in self.test_items]))
+     
+     def __len__(self):
+@@ -406,7 +407,7 @@ def evaluate(pad_func, model, img_dir, save_dir, save_tag):
+         datafolder,
+         batch_size=1,
+         shuffle=False,
+-        num_workers=12,
++        num_workers=int(os.environ.get('NUM_WORKERS', 12)),
+         drop_last=False,
+         collate_fn=collate_fn
+     )
+@@ -421,6 +422,14 @@ def evaluate(pad_func, model, img_dir, save_dir, save_tag):
+ 
+     # load pos/neg ensembled prompt embeddings
+     text_feat_dict = torch.load('../ckpt/infer_text_embedding_merlin.pt')
++    if os.environ.get('TEXT_ITEMS'):   # encode the (negative, positive) prompts with RADAR's text tower (training recipe)
++        items = json.load(open(os.environ['TEXT_ITEMS']))
++        text_feat_dict = {}
++        for k, v in items.items():
++            text = model.tokenizer([v['neg'], v['pos']], padding="max_length", truncation=True, max_length=100,
++                                   return_tensors="pt").to('cuda')
++            text_embeds = model.text_encoder.forward_text(text).last_hidden_state
++            text_feat_dict[k] = F.normalize(model.text_proj(text_embeds[:, 0, :]), dim=-1)   # rows (neg, pos), as released
+     organ_feat_dict = {}
+     save_path = os.path.join(save_dir, f'RADAR_infer_results_{save_tag}.csv')
+     os.makedirs(save_dir, exist_ok=True)

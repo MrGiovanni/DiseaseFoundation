@@ -1,0 +1,114 @@
+organ,code,label
+adrenal gland,SCTID:1217058003+SCTID:237782001+SCTID:89977008,Adrenal thickening
+adrenal gland,SCTID:874912007,Adrenal gland nodule
+adrenal gland,SCTID:16357751000119101+SCTID:16357791000119106+SCTID:255036008+SCTID:302826002,Adrenal gland adenoma
+adrenal gland,SCTID:15634671000119101+SCTID:15636691000119106,Adrenal lesion
+bladder,SCTID:89977008,Bladder wall thickening
+bladder,SCTID:20568009,Bladder catheter
+bladder,SCTID:73368009,Bladder foley catheter
+bladder,SCTID:20154006,Bladder pneumaturia
+bladder,SCTID:300457003,Bladder soft tissue lesion
+bladder,SCTID:54768000,Bladder distension
+bladder,SCTID:197866008,Bladder diverticulum
+bladder,SCTID:38822007,Bladder cystitis
+esophagus,SCTID:28670008,Esophagus varices
+esophagus,SCTID:78974003,Esophagus dilatation
+esophagus,SCTID:89977008,Esophagus wall thickening
+gallbladder,SCTID:235919008+SCTID:266474003+SCTID:70342003,Gallbladder cholelithiasis
+gallbladder,SCTID:300346007,Gallbladder lesion
+gallbladder,SCTID:89977008,Gallbladder wall thickening
+gallbladder,SCTID:25322007,Gallbladder distension
+gallbladder,SCTID:271861000,Pericholecystic fluid
+gallbladder,SCTID:27123005,Gallbladder sludge
+gallbladder,SCTID:721723003,Gallbladder adenomyomatosis
+gallbladder,SCTID:76581006,Cholecystitis
+gallbladder,SCTID:126854002+SCTID:138561000119104,Gallbladder mass
+kidney,SCTID:52988006+SCTID:79131000119100,Kidney lesion
+kidney,SCTID:300848003+SCTID:309088003,Kidney mass
+kidney,SCTID:367643001+SCTID:431481000124104+SCTID:722223000+SCTID:77945009,Kidney cyst
+kidney,SCTID:95570007,Nephrolithiasis
+kidney,SCTID:43064006+SCTID:95581005,Hydronephrosis
+kidney,SCTID:1144325002+SCTID:197659005+SCTID:765773009+SCTID:765774003,Kidney atrophy
+kidney,SCTID:441872001,Kidney scarring
+kidney,SCTID:1255620003,Kidney obstructive uropathy
+kidney,SCTID:40068008,Hydroureteronephrosis
+kidney,SCTID:25990002+SCTID:5397007,Extrarenal pelvis
+kidney,SCTID:111404004+SCTID:257552002,Perinephric stranding
+kidney,SCTID:129128006,Kidney infection
+kidney,SCTID:36689008+SCTID:45816000,Pyelonephritis
+kidney,SCTID:197820003,Kidney pelviectasis
+kidney,SCTID:128310007,Kidney hypodensity
+kidney,SCTID:707770004+SCTID:94181000119108,Kidney duplicated collecting system
+kidney,SCTID:286628000,Nephrostomy tube
+kidney,SCTID:1078991000119106+SCTID:1079001000119106+SCTID:254921004,Kidney angiomyolipoma
+kidney,SCTID:49008000,Kidney malrotation
+kidney,SCTID:724103005,Perinephric fluid
+kidney,SCTID:129748009+SCTID:129755006+SCTID:237897009+SCTID:48638002,Kidney calcification
+liver,SCTID:128310007+SCTID:249565005,Liver hypodensity
+liver,SCTID:300331000,Liver lesion
+liver,SCTID:300332007+SCTID:300848003+SCTID:4147007,Liver mass
+liver,SCTID:85057007,Liver cyst
+liver,SCTID:197321007,Hepatic steatosis
+liver,SCTID:126851005,Liver neoplastic lesion
+liver,SCTID:14799000+SCTID:94381002,Liver metastasis
+liver,SCTID:80515008,Hepatomegaly
+liver,SCTID:45752008,Liver focal fatty infiltration
+liver,SCTID:62484002,Liver fibrosis
+liver,SCTID:19943007,Liver cirrhosis
+liver,SCTID:92186001,Liver benign lesion
+liver,SCTID:79654002,Liver edema
+liver,SCTID:93469006,Liver hemangioma
+liver,SCTID:267038008,Liver periportal edema
+liver,SCTID:129748009+SCTID:129755006,Liver calcification
+liver,SCTID:128241005,Hepatitis
+liver,SCTID:174425003+SCTID:18027006,Liver transplant
+liver,SCTID:27916005+SCTID:75100008,Liver abscess
+liver,SCTID:17672001+SCTID:271861000+SCTID:429494008+SCTID:715068009,Liver fluid collection
+liver,SCTID:428187007,Liver nodule
+liver,SCTID:714253009,Liver granuloma
+liver,SCTID:128926000,Liver post-treatment changes
+liver,SCTID:19585003,Liver postsurgical change
+liver,SCTID:27721004,Liver biliary hamartoma
+liver,SCTID:89835009,Liver atrophy
+liver,SCTID:442021009,Liver enlargement
+pancreas,SCTID:235493004+SCTID:235969000+SCTID:25322007,Pancreas ductal dilatation
+pancreas,SCTID:88281007,Pancreas atrophy
+pancreas,SCTID:425810000,Pancreatic mass
+pancreas,SCTID:690771000119106,Pancreas ipmn
+pancreas,SCTID:44636008+SCTID:75694006,Pancreatitis
+pancreas,SCTID:773200006,Pancreas fatty atrophy
+pancreas,SCTID:235957008+SCTID:271861000+SCTID:429494008,Pancreas fluid collection
+pancreas,SCTID:1284843006+SCTID:257552002,Pancreas fat stranding
+pancreas,SCTID:235494005,Chronic pancreatitis
+pancreas,SCTID:129748009+SCTID:129755006,Pancreas calcification
+pancreas,SCTID:31258000,Pancreas cyst
+pancreas,SCTID:197456007,Acute pancreatitis
+pancreas,SCTID:111374002,Pancreas pseudocyst
+pancreas,SCTID:19585003,Pancreas postsurgical changes
+prostate,SCTID:249607009,Prostatomegaly
+prostate,SCTID:1259248003,Prostate calcifications
+prostate,SCTID:266569009,Benign prostatic hyperplasia
+spleen,SCTID:16294009,Splenomegaly
+spleen,SCTID:141701000119101+SCTID:52988006,Spleen lesion
+spleen,SCTID:10362008,Splenule
+spleen,SCTID:300848003,Spleen mass
+spleen,SCTID:22996003,Spleen infarct
+spleen,SCTID:45647009+SCTID:48391002,Spleen granuloma
+spleen,SCTID:442360003,Spleen calcification
+spleen,SCTID:79040006,Spleen cyst
+spleen,SCTID:128310007,Spleen hypodensity
+spleen,SCTID:93472004,Spleen hemangioma
+stomach,SCTID:84089009,Stomach hiatal hernia
+stomach,SCTID:442338001,Gastric bypass
+stomach,SCTID:19923001+SCTID:25062003+SCTID:303699009,Stomach enteric tube
+stomach,SCTID:49245001,Gastrojejunostomy
+stomach,SCTID:83059008,Gastric tube
+stomach,SCTID:735499005,Gastric distension
+stomach,SCTID:173747005,Roux-en-y gastric bypass
+stomach,SCTID:470571004,Gastrostomy tube
+stomach,SCTID:17102003,Nasogastric tube
+stomach,SCTID:89977008,Stomach wall thickening
+stomach,SCTID:128060009+SCTID:91109007,Stomach varices
+stomach,SCTID:126824007+SCTID:300297002,Stomach mass
+stomach,SCTID:79654002,Stomach edema
+stomach,SCTID:4556007,Gastritis

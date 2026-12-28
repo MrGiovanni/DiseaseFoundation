@@ -1,0 +1,219 @@
+label,organ
+Adrenal nodule,adrenal gland
+Adrenal thickening,adrenal gland
+Adrenal gland nodule,adrenal gland
+Adrenal gland adenoma,adrenal gland
+Adrenal lesion,adrenal gland
+Adrenal gland lesion,adrenal gland
+Adrenal gland lymphomatous infiltration,adrenal gland
+Adrenal gland metastasis,adrenal gland
+Adrenal gland nodularity,adrenal gland
+Intravesical air,bladder
+Bladder wall thickening,bladder
+Bladder percutaneous catheter,bladder
+Bladder catheter,bladder
+Bladder irregularity,bladder
+Bladder foley catheter,bladder
+Bladder pneumaturia,bladder
+Bladder soft tissue lesion,bladder
+Bladder distension,bladder
+Bladder diverticulum,bladder
+Bladder cystitis,bladder
+Bladder mass,bladder
+Bladder soft tissue density,bladder
+Bladder calculus,bladder
+Neobladder,bladder
+Esophagus varices,esophagus
+Esophageal fluid,esophagus
+Fluid-filled esophagus,esophagus
+Esophagus dilatation,esophagus
+Esophagus wall thickening,esophagus
+Esophagitis,esophagus
+Patulous esophagus,esophagus
+Esophagojejunostomy,esophagus
+Gallbladder cholelithiasis,gallbladder
+Gallbladder vicarious excretion of contrast,gallbladder
+Gallbladder lesion,gallbladder
+Gallbladder wall thickening,gallbladder
+Gallbladder distension,gallbladder
+Gallbladder enlargement,gallbladder
+Pericholecystic fluid,gallbladder
+Gallbladder sludge,gallbladder
+Gallbladder adenomyomatosis,gallbladder
+Cholecystitis,gallbladder
+Gallbladder mass,gallbladder
+Gallbladder fat stranding,gallbladder
+Gallbladder surgical clips,gallbladder
+Absent gallbladder,gallbladder
+Gallbladder wall edema,gallbladder
+Kidney contrast excretion,kidney
+Medical renal disease,kidney
+Kidney lesion,kidney
+Kidney mass,kidney
+Kidney soft tissue encasement,kidney
+Kidney cyst,kidney
+Kidney urothelial enhancement,kidney
+Kidney gas foci,kidney
+Kidney urolithiasis,kidney
+Nephrolithiasis,kidney
+Hydronephrosis,kidney
+Kidney atrophy,kidney
+Kidney cortical defect,kidney
+Kidney scarring,kidney
+Kidney congenital anomaly,kidney
+Delayed nephrogram,kidney
+Kidney obstructive uropathy,kidney
+Hydronephroureter,kidney
+Obstructive nephropathy,kidney
+Hydroureteronephrosis,kidney
+Extrarenal pelvis,kidney
+Perinephric stranding,kidney
+Kidney heterogeneous enhancement,kidney
+Kidney infection,kidney
+Pyelonephritis,kidney
+Kidney urinary tract infection,kidney
+Kidney pelviectasis,kidney
+Kidney hypodensity,kidney
+Striated nephrogram,kidney
+Duplex kidney,kidney
+Kidney duplicated collecting system,kidney
+Renal tumor,kidney
+Kidney drainage catheter,kidney
+Nephrostomy tube,kidney
+Kidney tumor,kidney
+Kidney angiomyolipoma,kidney
+Kidney malrotation,kidney
+Kidney benign lesion,kidney
+Kidney lipoma,kidney
+Perinephric fluid,kidney
+Kidney calcification,kidney
+Kidney neoplasm,kidney
+Delayed renal enhancement,kidney
+Kidney complex cyst,kidney
+Kidney malignancy,kidney
+Liver geographic enhancement,liver
+Liver hypodensity,liver
+Hepatocellular disease,liver
+Liver parenchymal heterogeneity,liver
+Liver lesion,liver
+Liver mass,liver
+Liver hypodense lesion,liver
+Liver cyst,liver
+Liver steatosis,liver
+Hepatic steatosis,liver
+Liver neoplastic lesion,liver
+Liver malignancy,liver
+Liver metastasis,liver
+Hepatomegaly,liver
+Liver heterogeneous enhancement,liver
+Chronic liver disease,liver
+Liver focal fatty infiltration,liver
+Liver vascular focus,liver
+Liver fibrosis,liver
+Liver cirrhosis,liver
+Liver benign lesion,liver
+Liver edema,liver
+Liver hemangioma,liver
+Liver foci,liver
+Liver periportal edema,liver
+Liver calcification,liver
+Hepatitis,liver
+Liver transplant,liver
+Liver collection,liver
+Liver abscess,liver
+Liver fluid collection,liver
+Liver nodule,liver
+Liver granuloma,liver
+Liver post-treatment changes,liver
+Liver postsurgical change,liver
+Liver retractor injury,liver
+Liver biliary hamartoma,liver
+Liver atrophy,liver
+Liver enlargement,liver
+Liver hypertrophy,liver
+Liver cholangiocarcinoma,liver
+Liver active extravasation,liver
+Liver hematoma,liver
+Liver laceration,liver
+Hepatic congestion,liver
+Hepatocellular carcinoma (hcc),liver
+Liver surgical clips,liver
+Pancreas hypodensity,pancreas
+Pancreatic lesion,pancreas
+Pancreas ductal dilatation,pancreas
+Pancreas atrophy,pancreas
+Pancreas mass,pancreas
+Pancreatic mass,pancreas
+Pancreas ipmn,pancreas
+Pancreatitis,pancreas
+Pancreas fatty atrophy,pancreas
+Pancreas fluid collection,pancreas
+Pancreas fat stranding,pancreas
+Chronic pancreatitis,pancreas
+Pancreas heterogeneous enhancement,pancreas
+Pancreas calcification,pancreas
+Pancreas cyst,pancreas
+Acute pancreatitis,pancreas
+Pancreas pseudocyst,pancreas
+Pancreas post-treatment changes,pancreas
+Pancreas postsurgical changes,pancreas
+Pancreatic cancer,pancreas
+Pancreas injury,pancreas
+Pancreas necrosis,pancreas
+Pancreas lesion,pancreas
+Pancreaticojejunostomy,pancreas
+Pancreas stent,pancreas
+Prostate heterogeneous enhancement,prostate
+Prostatomegaly,prostate
+Prostate lesion,prostate
+Prostate calcifications,prostate
+Benign prostatic hyperplasia,prostate
+Prostate hyperplasia,prostate
+Prostate enlargement,prostate
+Prostate turp,prostate
+Splenic lesions,spleen
+Small spleen,spleen
+Splenomegaly,spleen
+Spleen lesion,spleen
+Splenule,spleen
+Spleen mass,spleen
+Splenic mass,spleen
+Spleen infarct,spleen
+Spleen soft tissue nodule,spleen
+Spleen granuloma,spleen
+Spleen calcification,spleen
+Spleen cyst,spleen
+Spleen hypodensity,spleen
+Spleen benign lesion,spleen
+Spleen hemangioma,spleen
+Spleen metastasis,spleen
+Spleen fluid collection,spleen
+Spleen varices,spleen
+Stomach soft tissue density,stomach
+Stomach hiatal hernia,stomach
+Gastric bypass,stomach
+Stomach enteric tube,stomach
+Gastroenterostomy,stomach
+Gastrojejunostomy,stomach
+Gastric tube,stomach
+Gastric distension,stomach
+Roux-en-y gastric bypass,stomach
+Gastrostomy tube,stomach
+Gastric lesion,stomach
+Nasogastric tube,stomach
+Stomach wall thickening,stomach
+Stomach varices,stomach
+Stomach mass,stomach
+Stomach distension,stomach
+Stomach edema,stomach
+Gastric cancer,stomach
+Gastritis,stomach
+Stomach fundoplication,stomach
+Gastrojejunostomy tube,stomach
+Kidney cortical lobulation versus small angiomyolipoma (aml),kidney
+Liver riedel's lobe,liver
+Pancreaticoenterostomy,pancreas
+Bifid pancreatic duct,pancreas
+Spleen developmental variant,spleen
+Splenic injury,spleen
+Gastric antral repair,stomach

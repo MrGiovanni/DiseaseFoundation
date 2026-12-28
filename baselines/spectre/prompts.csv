@@ -1,0 +1,219 @@
+label,positive,negative
+Adrenal nodule,Adrenal gland: adrenal nodule,Adrenal gland: unremarkable
+Adrenal thickening,Adrenal gland: adrenal thickening,Adrenal gland: unremarkable
+Adrenal gland nodule,Adrenal gland: nodule,Adrenal gland: unremarkable
+Adrenal gland adenoma,Adrenal gland: adenoma,Adrenal gland: unremarkable
+Adrenal lesion,Adrenal gland: adrenal lesion,Adrenal gland: unremarkable
+Adrenal gland lesion,Adrenal gland: lesion,Adrenal gland: unremarkable
+Adrenal gland lymphomatous infiltration,Adrenal gland: lymphomatous infiltration,Adrenal gland: unremarkable
+Adrenal gland metastasis,Adrenal gland: metastasis,Adrenal gland: unremarkable
+Adrenal gland nodularity,Adrenal gland: nodularity,Adrenal gland: unremarkable
+Intravesical air,Bladder: intravesical air,Bladder: unremarkable
+Bladder wall thickening,Bladder: wall thickening,Bladder: unremarkable
+Bladder percutaneous catheter,Bladder: percutaneous catheter,Bladder: unremarkable
+Bladder catheter,Bladder: catheter,Bladder: unremarkable
+Bladder irregularity,Bladder: irregularity,Bladder: unremarkable
+Bladder foley catheter,Bladder: foley catheter,Bladder: unremarkable
+Bladder pneumaturia,Bladder: pneumaturia,Bladder: unremarkable
+Bladder soft tissue lesion,Bladder: soft tissue lesion,Bladder: unremarkable
+Bladder distension,Bladder: bladder distension,Bladder: unremarkable
+Bladder diverticulum,Bladder: diverticulum,Bladder: unremarkable
+Bladder cystitis,Bladder: cystitis,Bladder: unremarkable
+Bladder mass,Bladder: bladder mass,Bladder: unremarkable
+Bladder soft tissue density,Bladder: soft tissue density,Bladder: unremarkable
+Bladder calculus,Bladder: calculus,Bladder: unremarkable
+Neobladder,Bladder: neobladder,Bladder: unremarkable
+Esophagus varices,Esophagus: varices,Esophagus: unremarkable
+Esophageal fluid,Esophagus: esophageal fluid,Esophagus: unremarkable
+Fluid-filled esophagus,Esophagus: fluid-filled esophagus,Esophagus: unremarkable
+Esophagus dilatation,Esophagus: dilatation,Esophagus: unremarkable
+Esophagus wall thickening,Esophagus: wall thickening,Esophagus: unremarkable
+Esophagitis,Esophagus: esophagitis,Esophagus: unremarkable
+Patulous esophagus,Esophagus: patulous esophagus,Esophagus: unremarkable
+Esophagojejunostomy,Esophagus: esophagojejunostomy,Esophagus: unremarkable
+Gallbladder cholelithiasis,Gallbladder: cholelithiasis,Gallbladder: unremarkable
+Gallbladder vicarious excretion of contrast,Gallbladder: vicarious excretion of contrast,Gallbladder: unremarkable
+Gallbladder lesion,Gallbladder: lesion,Gallbladder: unremarkable
+Gallbladder wall thickening,Gallbladder: wall thickening,Gallbladder: unremarkable
+Gallbladder distension,Gallbladder: distension,Gallbladder: unremarkable
+Gallbladder enlargement,Gallbladder: gallbladder enlargement,Gallbladder: unremarkable
+Pericholecystic fluid,Gallbladder: pericholecystic fluid,Gallbladder: unremarkable
+Gallbladder sludge,Gallbladder: sludge,Gallbladder: unremarkable
+Gallbladder adenomyomatosis,Gallbladder: adenomyomatosis,Gallbladder: unremarkable
+Cholecystitis,Gallbladder: cholecystitis,Gallbladder: unremarkable
+Gallbladder mass,Gallbladder: mass,Gallbladder: unremarkable
+Gallbladder fat stranding,Gallbladder: fat stranding,Gallbladder: unremarkable
+Gallbladder surgical clips,Gallbladder: surgical clips,Gallbladder: unremarkable
+Absent gallbladder,Gallbladder: absent gallbladder,Gallbladder: unremarkable
+Gallbladder wall edema,Gallbladder: wall edema,Gallbladder: unremarkable
+Kidney contrast excretion,Kidney: contrast excretion,Kidney: unremarkable
+Medical renal disease,Kidney: medical renal disease,Kidney: unremarkable
+Kidney lesion,Kidney: lesion,Kidney: unremarkable
+Kidney mass,Kidney: mass,Kidney: unremarkable
+Kidney soft tissue encasement,Kidney: soft tissue encasement,Kidney: unremarkable
+Kidney cyst,Kidney: cyst,Kidney: unremarkable
+Kidney urothelial enhancement,Kidney: urothelial enhancement,Kidney: unremarkable
+Kidney gas foci,Kidney: gas foci,Kidney: unremarkable
+Kidney urolithiasis,Kidney: urolithiasis,Kidney: unremarkable
+Nephrolithiasis,Kidney: nephrolithiasis,Kidney: unremarkable
+Hydronephrosis,Kidney: hydronephrosis,Kidney: unremarkable
+Kidney atrophy,Kidney: atrophy,Kidney: unremarkable
+Kidney cortical defect,Kidney: cortical defect,Kidney: unremarkable
+Kidney scarring,Kidney: scarring,Kidney: unremarkable
+Kidney congenital anomaly,Kidney: congenital anomaly,Kidney: unremarkable
+Delayed nephrogram,Kidney: delayed nephrogram,Kidney: unremarkable
+Kidney obstructive uropathy,Kidney: obstructive uropathy,Kidney: unremarkable
+Hydronephroureter,Kidney: hydronephroureter,Kidney: unremarkable
+Obstructive nephropathy,Kidney: obstructive nephropathy,Kidney: unremarkable
+Hydroureteronephrosis,Kidney: hydroureteronephrosis,Kidney: unremarkable
+Extrarenal pelvis,Kidney: extrarenal pelvis,Kidney: unremarkable
+Perinephric stranding,Kidney: perinephric stranding,Kidney: unremarkable
+Kidney heterogeneous enhancement,Kidney: heterogeneous enhancement,Kidney: unremarkable
+Kidney infection,Kidney: infection,Kidney: unremarkable
+Pyelonephritis,Kidney: pyelonephritis,Kidney: unremarkable
+Kidney urinary tract infection,Kidney: urinary tract infection,Kidney: unremarkable
+Kidney pelviectasis,Kidney: pelviectasis,Kidney: unremarkable
+Kidney hypodensity,Kidney: hypodensity,Kidney: unremarkable
+Striated nephrogram,Kidney: striated nephrogram,Kidney: unremarkable
+Duplex kidney,Kidney: duplex kidney,Kidney: unremarkable
+Kidney duplicated collecting system,Kidney: duplicated collecting system,Kidney: unremarkable
+Renal tumor,Kidney: renal tumor,Kidney: unremarkable
+Kidney drainage catheter,Kidney: drainage catheter,Kidney: unremarkable
+Nephrostomy tube,Kidney: nephrostomy tube,Kidney: unremarkable
+Kidney tumor,Kidney: tumor,Kidney: unremarkable
+Kidney angiomyolipoma,Kidney: angiomyolipoma,Kidney: unremarkable
+Kidney malrotation,Kidney: malrotation,Kidney: unremarkable
+Kidney benign lesion,Kidney: benign lesion,Kidney: unremarkable
+Kidney lipoma,Kidney: lipoma,Kidney: unremarkable
+Perinephric fluid,Kidney: perinephric fluid,Kidney: unremarkable
+Kidney calcification,Kidney: calcification,Kidney: unremarkable
+Kidney neoplasm,Kidney: neoplasm,Kidney: unremarkable
+Delayed renal enhancement,Kidney: delayed renal enhancement,Kidney: unremarkable
+Kidney complex cyst,Kidney: complex cyst,Kidney: unremarkable
+Kidney malignancy,Kidney: malignancy,Kidney: unremarkable
+Liver geographic enhancement,Liver: geographic enhancement,Liver: unremarkable
+Liver hypodensity,Liver: hypodensity,Liver: unremarkable
+Hepatocellular disease,Liver: hepatocellular disease,Liver: unremarkable
+Liver parenchymal heterogeneity,Liver: parenchymal heterogeneity,Liver: unremarkable
+Liver lesion,Liver: lesion,Liver: unremarkable
+Liver mass,Liver: mass,Liver: unremarkable
+Liver hypodense lesion,Liver: hypodense lesion,Liver: unremarkable
+Liver cyst,Liver: cyst,Liver: unremarkable
+Liver steatosis,Liver: steatosis,Liver: unremarkable
+Hepatic steatosis,Liver: hepatic steatosis,Liver: unremarkable
+Liver neoplastic lesion,Liver: neoplastic lesion,Liver: unremarkable
+Liver malignancy,Liver: malignancy,Liver: unremarkable
+Liver metastasis,Liver: metastasis,Liver: unremarkable
+Hepatomegaly,Liver: hepatomegaly,Liver: unremarkable
+Liver heterogeneous enhancement,Liver: heterogeneous enhancement,Liver: unremarkable
+Chronic liver disease,Liver: chronic liver disease,Liver: unremarkable
+Liver focal fatty infiltration,Liver: focal fatty infiltration,Liver: unremarkable
+Liver vascular focus,Liver: vascular focus,Liver: unremarkable
+Liver fibrosis,Liver: fibrosis,Liver: unremarkable
+Liver cirrhosis,Liver: cirrhosis,Liver: unremarkable
+Liver benign lesion,Liver: benign lesion,Liver: unremarkable
+Liver edema,Liver: edema,Liver: unremarkable
+Liver hemangioma,Liver: hemangioma,Liver: unremarkable
+Liver foci,Liver: foci,Liver: unremarkable
+Liver periportal edema,Liver: periportal edema,Liver: unremarkable
+Liver calcification,Liver: calcification,Liver: unremarkable
+Hepatitis,Liver: hepatitis,Liver: unremarkable
+Liver transplant,Liver: liver transplant,Liver: unremarkable
+Liver collection,Liver: collection,Liver: unremarkable
+Liver abscess,Liver: abscess,Liver: unremarkable
+Liver fluid collection,Liver: fluid collection,Liver: unremarkable
+Liver nodule,Liver: nodule,Liver: unremarkable
+Liver granuloma,Liver: granuloma,Liver: unremarkable
+Liver post-treatment changes,Liver: post-treatment changes,Liver: unremarkable
+Liver postsurgical change,Liver: postsurgical change,Liver: unremarkable
+Liver retractor injury,Liver: retractor injury,Liver: unremarkable
+Liver biliary hamartoma,Liver: biliary hamartoma,Liver: unremarkable
+Liver atrophy,Liver: atrophy,Liver: unremarkable
+Liver enlargement,Liver: enlargement,Liver: unremarkable
+Liver hypertrophy,Liver: hypertrophy,Liver: unremarkable
+Liver cholangiocarcinoma,Liver: cholangiocarcinoma,Liver: unremarkable
+Liver active extravasation,Liver: active extravasation,Liver: unremarkable
+Liver hematoma,Liver: hematoma,Liver: unremarkable
+Liver laceration,Liver: laceration,Liver: unremarkable
+Hepatic congestion,Liver: hepatic congestion,Liver: unremarkable
+Hepatocellular carcinoma (hcc),Liver: hepatocellular carcinoma (hcc),Liver: unremarkable
+Liver surgical clips,Liver: surgical clips,Liver: unremarkable
+Pancreas hypodensity,Pancreas: hypodensity,Pancreas: unremarkable
+Pancreatic lesion,Pancreas: pancreatic lesion,Pancreas: unremarkable
+Pancreas ductal dilatation,Pancreas: ductal dilatation,Pancreas: unremarkable
+Pancreas atrophy,Pancreas: atrophy,Pancreas: unremarkable
+Pancreas mass,Pancreas: mass,Pancreas: unremarkable
+Pancreatic mass,Pancreas: pancreatic mass,Pancreas: unremarkable
+Pancreas ipmn,Pancreas: ipmn,Pancreas: unremarkable
+Pancreatitis,Pancreas: pancreatitis,Pancreas: unremarkable
+Pancreas fatty atrophy,Pancreas: fatty atrophy,Pancreas: unremarkable
+Pancreas fluid collection,Pancreas: fluid collection,Pancreas: unremarkable
+Pancreas fat stranding,Pancreas: fat stranding,Pancreas: unremarkable
+Chronic pancreatitis,Pancreas: chronic pancreatitis,Pancreas: unremarkable
+Pancreas heterogeneous enhancement,Pancreas: heterogeneous enhancement,Pancreas: unremarkable
+Pancreas calcification,Pancreas: calcification,Pancreas: unremarkable
+Pancreas cyst,Pancreas: cyst,Pancreas: unremarkable
+Acute pancreatitis,Pancreas: acute pancreatitis,Pancreas: unremarkable
+Pancreas pseudocyst,Pancreas: pseudocyst,Pancreas: unremarkable
+Pancreas post-treatment changes,Pancreas: post-treatment changes,Pancreas: unremarkable
+Pancreas postsurgical changes,Pancreas: postsurgical changes,Pancreas: unremarkable
+Pancreatic cancer,Pancreas: pancreatic cancer,Pancreas: unremarkable
+Pancreas injury,Pancreas: injury,Pancreas: unremarkable
+Pancreas necrosis,Pancreas: necrosis,Pancreas: unremarkable
+Pancreas lesion,Pancreas: lesion,Pancreas: unremarkable
+Pancreaticojejunostomy,Pancreas: pancreaticojejunostomy,Pancreas: unremarkable
+Pancreas stent,Pancreas: stent,Pancreas: unremarkable
+Prostate heterogeneous enhancement,Prostate: heterogeneous enhancement,Prostate: unremarkable
+Prostatomegaly,Prostate: prostatomegaly,Prostate: unremarkable
+Prostate lesion,Prostate: lesion,Prostate: unremarkable
+Prostate calcifications,Prostate: calcifications,Prostate: unremarkable
+Benign prostatic hyperplasia,Prostate: benign prostatic hyperplasia,Prostate: unremarkable
+Prostate hyperplasia,Prostate: hyperplasia,Prostate: unremarkable
+Prostate enlargement,Prostate: prostate enlargement,Prostate: unremarkable
+Prostate turp,Prostate: turp,Prostate: unremarkable
+Splenic lesions,Spleen: splenic lesions,Spleen: unremarkable
+Small spleen,Spleen: small spleen,Spleen: unremarkable
+Splenomegaly,Spleen: splenomegaly,Spleen: unremarkable
+Spleen lesion,Spleen: lesion,Spleen: unremarkable
+Splenule,Spleen: splenule,Spleen: unremarkable
+Spleen mass,Spleen: mass,Spleen: unremarkable
+Splenic mass,Spleen: splenic mass,Spleen: unremarkable
+Spleen infarct,Spleen: infarct,Spleen: unremarkable
+Spleen soft tissue nodule,Spleen: soft tissue nodule,Spleen: unremarkable
+Spleen granuloma,Spleen: granuloma,Spleen: unremarkable
+Spleen calcification,Spleen: calcification,Spleen: unremarkable
+Spleen cyst,Spleen: cyst,Spleen: unremarkable
+Spleen hypodensity,Spleen: hypodensity,Spleen: unremarkable
+Spleen benign lesion,Spleen: benign lesion,Spleen: unremarkable
+Spleen hemangioma,Spleen: hemangioma,Spleen: unremarkable
+Spleen metastasis,Spleen: metastasis,Spleen: unremarkable
+Spleen fluid collection,Spleen: fluid collection,Spleen: unremarkable
+Spleen varices,Spleen: varices,Spleen: unremarkable
+Stomach soft tissue density,Stomach: soft tissue density,Stomach: unremarkable
+Stomach hiatal hernia,Stomach: hiatal hernia,Stomach: unremarkable
+Gastric bypass,Stomach: gastric bypass,Stomach: unremarkable
+Stomach enteric tube,Stomach: enteric tube,Stomach: unremarkable
+Gastroenterostomy,Stomach: gastroenterostomy,Stomach: unremarkable
+Gastrojejunostomy,Stomach: gastrojejunostomy,Stomach: unremarkable
+Gastric tube,Stomach: gastric tube,Stomach: unremarkable
+Gastric distension,Stomach: gastric distension,Stomach: unremarkable
+Roux-en-y gastric bypass,Stomach: roux-en-y gastric bypass,Stomach: unremarkable
+Gastrostomy tube,Stomach: gastrostomy tube,Stomach: unremarkable
+Gastric lesion,Stomach: gastric lesion,Stomach: unremarkable
+Nasogastric tube,Stomach: nasogastric tube,Stomach: unremarkable
+Stomach wall thickening,Stomach: wall thickening,Stomach: unremarkable
+Stomach varices,Stomach: varices,Stomach: unremarkable
+Stomach mass,Stomach: mass,Stomach: unremarkable
+Stomach distension,Stomach: distension,Stomach: unremarkable
+Stomach edema,Stomach: edema,Stomach: unremarkable
+Gastric cancer,Stomach: gastric cancer,Stomach: unremarkable
+Gastritis,Stomach: gastritis,Stomach: unremarkable
+Stomach fundoplication,Stomach: fundoplication,Stomach: unremarkable
+Gastrojejunostomy tube,Stomach: gastrojejunostomy tube,Stomach: unremarkable
+Kidney cortical lobulation versus small angiomyolipoma (aml),Kidney: cortical lobulation versus small angiomyolipoma (aml),Kidney: unremarkable
+Liver riedel's lobe,Liver: riedel's lobe,Liver: unremarkable
+Pancreaticoenterostomy,Pancreas: pancreaticoenterostomy,Pancreas: unremarkable
+Bifid pancreatic duct,Pancreas: bifid pancreatic duct,Pancreas: unremarkable
+Spleen developmental variant,Spleen: developmental variant,Spleen: unremarkable
+Splenic injury,Spleen: splenic injury,Spleen: unremarkable
+Gastric antral repair,Stomach: gastric antral repair,Stomach: unremarkable

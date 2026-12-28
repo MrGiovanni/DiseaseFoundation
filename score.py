@@ -1,6 +1,11 @@
 """AUROC of disease scores (infer.py --ensemble outputs) against CT labels, with the Table 3 protocol.
 
     python score.py --pred OUT --labels LABELS.csv --prompts prompts/merlin_test.yaml [--variants V0 V2-pavg] [--out DIR]
+    python score.py --pred SCORES.csv.gz --volumes VOLUMES.csv.gz --labels ... --prompts ... --variants score   (baselines)
+
+SCORES.csv.gz (a score file, e.g. a baseline's; see baselines/README.md): case, organ, code and one column per variant.
+organ is a region, or a paired organ ('kidney', 'adrenal gland') whose score then applies to both sides; code may be a
+merged code 'A+B' (the score applies to every member). VOLUMES.csv.gz: case, organ (region), volume_mm3.
 
 LABELS.csv: case, organ, code, label (1 / 0). organ is a region: 'liver', 'gallbladder', 'left kidney', 'right adrenal
 gland'... (or the unsided organ with --unsided); code is a disease code of the prompt YAML or one member of a merged
@@ -23,8 +28,6 @@ import os
 import numpy as np
 import pandas as pd
 from scipy.stats import rankdata
-
-from disease_foundation.prompts import load_diseases
 
 KEY = ['case', 'organ', 'code']
 base = lambda region: region.replace('left ', '').replace('right ', '')
@@ -74,6 +77,31 @@ def load_predictions(pred_dir, variants, unsided=False):
     return s, volume
 
 
+def load_score_file(path, variants, volumes, unsided=False):
+    """A score file and a volume file (see the module docstring) -> the same outputs as load_predictions."""
+    d = pd.read_csv(path, dtype={'case': str, 'organ': str, 'code': str}, keep_default_na=False)
+    missing = [v for v in variants if v not in d]
+    if missing:
+        raise SystemExit(f'{path}: no column {missing}')
+    d[variants] = d[variants].apply(pd.to_numeric, errors='coerce')
+    if not np.isfinite(d[variants].to_numpy(dtype=float)).all():
+        raise SystemExit(f'{path}: non-numeric or non-finite scores')
+    paired = d.organ.isin(['kidney', 'adrenal gland'])
+    if not unsided:
+        d = pd.concat([d[~paired]] + [d[paired].assign(organ=side + ' ' + d[paired].organ) for side in ('left', 'right')],
+                      ignore_index=True)
+    s = d[KEY + variants]
+    if unsided:
+        s = s.assign(organ=s.organ.map(base)).groupby(KEY, as_index=False)[variants].max()
+    s = s.assign(code=s.code.str.split('+')).explode('code')
+    v = pd.read_csv(volumes, dtype={'case': str})
+    volume = {}
+    for case, region, mm3 in zip(v.case, v.organ, v.volume_mm3):
+        volume[case, region] = mm3
+        volume[case, base(region)] = max(volume.get((case, base(region)), 0.0), mm3)
+    return s, volume
+
+
 def evaluate(labels, scores, volume, names, variants, min_pos=20, min_neg=1, min_cm3=1.0, mean='organs',
              keep_removal=False):
     """The protocol of the module docstring.
@@ -119,7 +147,8 @@ def evaluate(labels, scores, volume, names, variants, min_pos=20, min_neg=1, min
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--pred', required=True, help='infer.py output directory (run with --ensemble)')
+    ap.add_argument('--pred', required=True, help='infer.py output directory (run with --ensemble), or a score file')
+    ap.add_argument('--volumes', help='organ volumes (case, organ, volume_mm3); needed with a score file')
     ap.add_argument('--labels', required=True)
     ap.add_argument('--prompts', required=True, help='the prompt YAML used by infer.py (disease names for the merge)')
     ap.add_argument('--variants', nargs='+', default=['V0', 'V2-pavg'])
@@ -132,12 +161,18 @@ def main():
     ap.add_argument('--keep_removal', action='store_true', help='keep organ-removal diseases (step 1 off)')
     ap.add_argument('--out', help='write per_region.csv, per_disease.csv, per_organ.csv, summary.json here')
     a = ap.parse_args()
+    from disease_foundation.prompts import load_diseases   # imported here: baselines/check.py uses this module without torch
     labels = pd.read_csv(a.labels, dtype={'case': str, 'code': str})
     if a.organs:
         labels = labels[labels.organ.map(base).isin(a.organs)]
     names = {(organ.replace('_', ' ').replace('gall bladder', 'gallbladder'), c): d['name'].split(':', 1)[1]
              for organ, ds in load_diseases(a.prompts).items() for d in ds for c in d['code'].split('+')}
-    scores, volume = load_predictions(a.pred, a.variants, a.unsided)
+    if os.path.isfile(a.pred):
+        if not a.volumes:
+            ap.error('--volumes is required with a score file')
+        scores, volume = load_score_file(a.pred, a.variants, a.volumes, a.unsided)
+    else:
+        scores, volume = load_predictions(a.pred, a.variants, a.unsided)
     per_region, per_disease, per_organ, overall = evaluate(labels, scores, volume, names, a.variants, a.min_pos,
                                                            a.min_neg, a.min_cm3, a.mean, a.keep_removal)
     print(per_organ.round(4).to_string())

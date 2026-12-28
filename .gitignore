@@ -12,3 +12,6 @@ __pycache__/
 *.pyc
 work/
 weights/
+!baselines/**/*.csv
+!baselines/**/*.tsv
+my_scores/

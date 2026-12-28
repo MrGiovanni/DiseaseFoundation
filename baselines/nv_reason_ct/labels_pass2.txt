@@ -1,0 +1,49 @@
+Adrenal gland lesion
+Adrenal gland lymphomatous infiltration
+Adrenal gland metastasis
+Adrenal gland nodularity
+Bladder mass
+Bladder soft tissue density
+Bladder calculus
+Neobladder
+Esophagus varices
+Esophageal fluid
+Fluid-filled esophagus
+Esophagus dilatation
+Esophagus wall thickening
+Esophagitis
+Patulous esophagus
+Esophagojejunostomy
+Gallbladder fat stranding
+Gallbladder surgical clips
+Absent gallbladder
+Gallbladder wall edema
+Kidney neoplasm
+Delayed renal enhancement
+Kidney complex cyst
+Kidney malignancy
+Liver hypertrophy
+Liver cholangiocarcinoma
+Liver active extravasation
+Liver hematoma
+Liver laceration
+Hepatic congestion
+Hepatocellular carcinoma (hcc)
+Liver surgical clips
+Pancreas necrosis
+Pancreas lesion
+Pancreaticojejunostomy
+Pancreas stent
+Prostate turp
+Spleen metastasis
+Spleen fluid collection
+Spleen varices
+Stomach fundoplication
+Gastrojejunostomy tube
+Kidney cortical lobulation versus small angiomyolipoma (aml)
+Liver riedel's lobe
+Pancreaticoenterostomy
+Bifid pancreatic duct
+Spleen developmental variant
+Splenic injury
+Gastric antral repair
