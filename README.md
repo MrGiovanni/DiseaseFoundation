@@ -96,7 +96,7 @@ Download the model weights (`disease_foundation.pt`) and the prompt vectors (`pr
 
 ```bash
 pip install -U huggingface_hub   # provides the hf command
-hf download AbdomenAtlas/DiseaseFoundation --repo-type dataset --local-dir weights
+hf download AbdomenAtlas/DiseaseFoundation --local-dir weights
 ```
 
 ## Quick start: your own CT
