@@ -23,20 +23,11 @@
   <img src="documents/teaser.png" width="100%" alt="Disease Foundation overview"/>
 </p>
 
-> [!IMPORTANT]
-> **Paper to be released soon!** The model weights are on [Hugging Face](https://huggingface.co/AbdomenAtlas/DiseaseFoundation).
-
 ## Disease Foundation
 
-*Disease detection is one of the main reasons why patients undergo medical scans. Yet, most medical foundation vision-language models (VLMs) are not pretrained to detect diseases. Instead, they often learn to match entire medical images with entire radiology reports. This coarse alignment is particularly problematic in medical imaging, where a disease may occupy only a few words in a report and as little as 0.0001% of a 3D CT scan.*
+We introduce **Disease Foundation**, a vision-language foundation model that learns to detect and segment diseases directly from radiology reports, without requiring disease segmentation masks. Our new loss functions transform disease descriptions into constraints on disease **presence, location, and extent**, enabling the model to align high-resolution, voxel-level 3D image features with diseases and their attributes. 
 
-Disease segmentation is a promising alternative to contrastive pretraining: it directly teaches disease detection while enforcing disease localization, improving interpretability and generalization. Segmentation has surpassed classification and VLMs in tasks such as cancer detection. However, **disease segmentation masks are scarce, while radiology reports are available at scale.**
-
-Thus, we ask: **Can large-scale, report-supervised disease segmentation support the pretraining of medical foundation VLMs?**
-
-We introduce **Disease Foundation**, a vision-language foundation model that learns to detect and segment diseases directly from radiology reports, without requiring disease segmentation masks. Our new loss functions transform disease descriptions into constraints on disease **presence, location, and extent**, enabling the model to align high-resolution, voxel-level 3D image features with diseases and their attributes.
-
-Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT.
+Unlike traditional CLIP-based VLM pre-training, Disease Foundation directly trains the AI model to detect and localize diseases, a key medical task, improving data and compute efficiency. Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
 
 
 ## Highlights
@@ -54,11 +45,8 @@ Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed
 </p>
 
 On the Merlin official test (4,990 CTs), Disease Foundation 
-surpasses leading medical foundation VLMs in the detection of 113 diseases across 10 organs. It surpasses RADAR on 91/110 diseases (83%), RadFinder on 107/113 (95%), FlexiCT on
-106/113 (94%), NV-Reason-CT on 112/113 (99%), Jolia on 109/113 (96%), Merlin on 113/113 (100%), and SPECTRE on
-112/113 (99%). Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 8
-times more data. These results highlight the effectiveness and data efficiency of report-supervised disease
-segmentation as an alternative to contrastive pretraining. 
+surpasses leading medical foundation VLMs in the detection of 113 diseases across 10 organs. Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 8
+times more data.
 
 
 ## Paper
