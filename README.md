@@ -1,6 +1,6 @@
 <h1 align="center">Disease Foundation</h1>
 
-<h3 align="center">Learning Disease Detection and Segmentation from Radiology Reports</h3>
+<h3 align="center">A Foundation Medical VLM by Learning Disease Detection and Segmentation from Radiology Reports</h3>
 
 <div align="center">
 
@@ -27,18 +27,19 @@
 
 We introduce **Disease Foundation**, a medical vision-language model. Instead of CLIP-style pre-training, Disease Foundation is directly trained to detect and segment diseases. Since segmentation masks are scarce, we use radiology reports to train at scale: new loss functions teach Disease Foundation to segment diseases that match each report's description of disease presence, location, extent, and attributes. Disease Foundation performed zero-shot text-prompted disease detection and segmentation, and learns high-resolution 3D features aligned with language.
 
-By directly training to detect and localize diseases, key medical tasks, Disease Foundation achieves better data and compute efficiency. Trained on **186K CT scans and radiology reports**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
+By directly training to detect and localize diseases, key medical tasks, Disease Foundation achieves better data and compute efficiency. Trained on **186K CT scans and radiology reports (1,800,000 diseases and abnormalities)**, Disease Foundation surpassed medical foundation VLMs trained on about 8 to 12 times more data. Externally evaluated on 113 diseases, Disease Foundation establishes a new public state-of-the-art in open-vocabulary disease detection for abdominal CT, surpassing 7 foundation VLMs from leading companies and universities.
 
 > Download the model: [![Models](https://img.shields.io/badge/🤗_Models-Hugging_Face-yellow)](https://huggingface.co/AbdomenAtlas/DiseaseFoundation)
 
 
 ## Highlights
 
-- **186K CT scans and radiology reports** used for pretraining in the paper.
+-  Open vocabulary, zero-shot disease **detection and segmentation**, with over 13,000 distinct diseases and abnormalities in the training set.
+-  State-of-the-art transfer learning to **detection, segmentation, and report generation**.
+- **186K CT scans and radiology reports** used for pre-training.
 - Surpasses VLMs trained on **8 to 11 times more data** in disease detection.
 - **No disease segmentation masks required for pretraining.**
 - **High-resolution, 3D features aligned with language-aligment to diseases and their attributes.**
-- **Detects** diseases, **segments** diseases, and supports **report generation**.
 
 ## State-of-the-art disease detection across 113 diseases
 
