@@ -52,7 +52,7 @@ By directly training to detect and localize diseases, key medical tasks, Disease
 
 
 **External Test on the Merlin Official Test Set.** Disease Foundation 
-surpasses leading medical foundation VLMs in the detection of 113 diseases across 10 organs. Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 8
+surpasses leading medical foundation VLMs in the detection of 113 diseases and abnormalities across 10 organs. Disease Foundation achieves superior average disease detection AUC despite RADAR being trained on 8
 times more data. *No CT scan from Merlin (train or test) was used to train Disease Foundation.* Other models in the table may have seen Merlin data in training.
 
 | Rank | Model | Institution | Mean AUC (%) | Links |
