@@ -285,6 +285,4 @@ FlexiCT, RadFinder and RADAR) are in [baselines/README.md](baselines/README.md).
 ## License
 
 © The Johns Hopkins University. This work is licensed under
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); see [LICENSE.txt](LICENSE.txt) (the same licence
-as the Disease Foundation project). The Merlin CTs and the MerlinPlus masks are under their own terms; see "Data terms"
-above.
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); see [LICENSE.txt](LICENSE.txt). The Merlin CTs and the MerlinPlus masks are under their own terms; see "Data terms" above. Paper content is covered by patents pending.
