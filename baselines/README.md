@@ -116,7 +116,9 @@ $ENVS/jolia/bin/python baselines/jolia/run.py --jolia $MODELS/Jolia --text_model
 $ENVS/check/bin/python baselines/check.py jolia --scores my_scores/jolia.csv.gz
 ```
 
-Prompts: the 8 templates of the Jolia paper, for the findings of `jolia/prompt_findings.csv`. Loading the CTs is
+Prompts: the 8 positive/negative template pairs of the Jolia paper (Table 15), e.g. "there is evidence of {finding}" /
+"there is no evidence of {finding}", filled with each finding of `jolia/prompt_findings.csv`. A finding's score is
+(positive − negative) similarity, averaged over the 8 pairs, summed over Jolia's global and organ heads. Loading the CTs is
 CPU-bound: `--workers N` sets the CPU processes (default 8); use about the number of free cores.
 
 ## Merlin

@@ -148,13 +148,24 @@ def ensemble(disease, logits, fits=None):
     return out
 
 
-def load_fits(path):
+def load_fits(path, released=None):
     """Fitted combiner parameters: JSON list of dict(organ, code, V4-LR?, L-class?). An entry with organ '*' gives the
-    shared L-class parameters used for diseases without their own. Returns a function (organ, code) -> fits."""
+    shared L-class parameters used for diseases without their own. Returns a function (organ, code) -> fits.
+
+    released: the (organ, code) pairs of the released disease list (prompts/merlin_test.yaml). Those diseases keep their
+    prompt ensemble (a fitted V4-LR, or the mean logit over S + D when too few positives were available to fit one).
+    Any other disease, e.g. a new one from your own prompt file, gets None: its score is the name prompt alone (V0)."""
     rows = {(f['organ'], f['code']): f for f in json.load(open(path))}
     shared = rows.get(('*', '*'), {}).get('L-class')
 
     def fits(organ, code):
+        if (organ, code) not in rows and released is not None and (organ, code) not in released:
+            return None
         f = rows.get((organ, code), {})
         return {'V4-LR': f.get('V4-LR'), 'L-class': f.get('L-class', shared)}
     return fits
+
+
+def released_diseases(path):
+    """The (organ, code) pairs of a prompt YAML (used for the released list, prompts/merlin_test.yaml)."""
+    return {(organ, e['code']) for organ, entries in yaml.safe_load(open(path)).items() for e in entries}

@@ -26,7 +26,8 @@ import torch
 from disease_foundation.crops import leaves, organ_crops
 from disease_foundation.model import ORGAN_CHANNELS, keep_region, load_model
 from disease_foundation.preprocess import foreground_box, load_ct, mask_paths_from_dir, normalize
-from disease_foundation.prompts import PromptBank, embed_missing, ensemble, load_diseases, load_fits, organ_prompts
+from disease_foundation.prompts import (PromptBank, embed_missing, ensemble, load_diseases, load_fits, organ_prompts,
+                                         released_diseases)
 from disease_foundation.segment import dice, segment
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -120,7 +121,8 @@ def write_case(out_dir, case, crops, issues, results, prompt_z, diseases, fits, 
             if d['name'] not in index:
                 continue
             s = ensemble(d, {p: np.array([x]) for p, x in index.items()}, fits(organ, d['code']) if fits else None)
-            # score: the Disease Foundation score (logit) = the prompt ensemble V4-LR with --fits, else the name prompt V0
+            # score: the Disease Foundation score (logit) = the prompt ensemble V4-LR with --fits for the released diseases;
+            # the name prompt V0 without --fits and for new diseases (not in prompts/merlin_test.yaml)
             rows.append(dict(organ=organ, region=region(leaf), code=d['code'], disease=d['disease'],
                              score=float(s.get('V4-LR', s['V0'])[0]), **{k: float(v[0]) for k, v in s.items()}))
     with open(f'{out_dir}/diseases.csv', 'w', newline='') as f:
@@ -174,7 +176,7 @@ def main():
         vectors, families = bank(prompts, device)
         with torch.no_grad():
             prompt_z[organ] = (prompts, model.encode_prompts(vectors, families))
-    fits = load_fits(a.fits) if a.fits else None
+    fits = load_fits(a.fits, released_diseases(f'{HERE}/prompts/merlin_test.yaml')) if a.fits else None
     if a.list:
         cases = [l.rstrip('\n').split('\t') for l in open(a.list) if l.strip()]
     else:

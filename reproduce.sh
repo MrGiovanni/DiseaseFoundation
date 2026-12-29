@@ -9,7 +9,7 @@
 set -euo pipefail
 
 REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-RELEASE_URL=https://huggingface.co/datasets/AbdomenAtlas/DiseaseFoundation/resolve/main   # weights and prompt vectors
+RELEASE_URL=https://huggingface.co/AbdomenAtlas/DiseaseFoundation/resolve/main   # weights and prompt vectors
 WEIGHTS="" BANK="" SUBSET=0 WORK=./work GPUS="" SHARED=""
 while [ $# -gt 0 ]; do
   case $1 in
@@ -71,7 +71,7 @@ data_step() {
       tar -xzf "$DATA/bin/azcopy.tar.gz" -C "$DATA/bin" --strip-components=1
     fi
     [ -t 0 ] && echo "Paste your Merlin download URL from Stanford AIMI (input hidden; it is not stored):"
-    IFS= read -r -s BLOB_URL; [ -n "$BLOB_URL" ] || { echo "no URL given" >&2; exit 2; }
+    IFS= read -r -s BLOB_URL || true; [ -n "$BLOB_URL" ] || { echo "no URL given" >&2; exit 2; }
     sed 's|^|merlin_data/|; s|$|.nii.gz|' "$CASES" > "$DATA/ct_files.txt"
     log "downloading $N CTs (about $((N * 120 / 1000)) GB)"
     AZCOPY_LOG_LOCATION=$DATA/azlogs AZCOPY_JOB_PLAN_LOCATION=$DATA/azplans "$DATA/bin/azcopy" cp "$BLOB_URL" "$DATA/merlin" \

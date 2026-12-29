@@ -171,7 +171,7 @@ python score.py --pred results/ --labels labels.csv.gz --prompts prompts/merlin_
 - `--workers N`: CPU processes that load and crop the next CTs while the GPU works.
 - `--claims FOLDER`: several processes or nodes share one case list; each CT runs once, and a rerun resumes.
 - `--save_masks`, `--save_features`: also save per-prompt masks or the organ feature maps.
-- `--prompts FILE`: your own disease list (see "Prompt file format").
+- `--prompts FILE`: your own disease list (see "Prompt file format"). New diseases are scored with their name prompt.
 - `--embed_model PATH`: a local Qwen3-Embedding-8B, used to encode new prompts that are missing from `prompt_bank.npz`.
 - **Case ids:** use stable case ids, because the crop placement is seeded by them.
 
@@ -187,7 +187,8 @@ python score.py --pred results/ --labels labels.csv.gz --prompts prompts/merlin_
    mask into one presence score per prompt.
 4. A disease's final score combines its name, synonyms and related SNOMED / RadLex prompts with a small logistic
    regression: the prompt ensemble in `fits/disease_foundation_ensemble.json`. The ensemble was fitted on 6,474 CTs
-   outside the Merlin test set.
+   outside the Merlin test set. It applies to the released diseases (`prompts/merlin_test.yaml`); a new disease from
+   your own prompt file is scored with its name prompt alone.
 
 </details>
 
